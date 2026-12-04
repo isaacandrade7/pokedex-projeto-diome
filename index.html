@@ -26,14 +26,22 @@
     <section class="content">
         <h1>Pokedex</h1>
 
+        <div class="controls">
+            <label for="searchInput" class="sr-only">Buscar Pokémon por nome ou número</label>
+            <input id="searchInput" class="search" type="search" placeholder="Buscar por nome ou número (ex.: pikachu, 25)" autocomplete="off">
+            <div id="typeFilters" class="type-filters" role="group" aria-label="Filtrar por tipo"></div>
+        </div>
+
         <ol id="pokemonList" class="pokemons"></ol>
 
         <p id="status" class="status" role="status" aria-live="polite"></p>
 
         <div class="pagination">
-            <button id="loadMoreButton" type="button">Carregar mais</button>
+            <button id="loadMoreButton" type="button" hidden>Carregar mais</button>
         </div>
     </section>
+
+    <dialog id="pokemonModal" class="modal" aria-labelledby="modalTitle"></dialog>
 
     <!-- Nosso JS (ordem importa) -->
     <script src="assets/js/pokemon-model.js"></script>
