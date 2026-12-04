@@ -21,6 +21,3 @@ assets/
   css/global.css, pokedex.css
   js/pokemon-model.js, poke-api.js, main.js
 ```
-
-## Publicar no GitHub Pages
-Settings > Pages > Branch `main` / pasta `/ (root)`.
